@@ -1,0 +1,171 @@
+<!DOCTYPE html>
+<html lang="id">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Portofolio Agil Alfarezi</title>
+    <link rel="stylesheet" href="style.css" />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap"
+      rel="stylesheet"
+      
+    />
+      <link rel="icon" type="icon" href="logo.jpg" />
+  </head>
+  <body>
+    <header>
+      <div class="container">
+        <h1 class="logo">Agil.dev</h1>
+        <nav>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#project">Project</a></li>
+            <li><a href="#about">About</a></li>
+            <li><a href="#gallery">Gallery</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </nav>
+      </div>
+    </header>
+
+    <main>
+      <section id="home" class="hero">
+        <div class="container">
+          <h2>Halo, Saya Agil Alfarezi 👋</h2>
+          <p>
+            Mahasiswa semester 5 Teknologi Informasi dari Universitas
+            Mahkota Tricom Unggul.
+          </p>
+          <p>Fokus pada pengembangan web dan teknologi baru.</p>
+          <a href="#project" class="btn">Lihat Proyek</a>
+        </div>
+      </section>
+
+      <section id="project" class="section-padding project-section">
+        <div class="container">
+          <h2>Project Saya</h2>
+          <div class="project-list">
+            <div class="project-card">
+              <h3>Kalkulator Sederhana</h3>
+              <p>
+                Proyek dasar menggunakan HTML, CSS, dan JavaScript untuk
+                melakukan operasi matematika sederhana.
+              </p>
+              <a href="#gallery" class="project-link">Lihat Demo</a>
+            </div>
+            <div class="project-card">
+              <h3>Web Arez Store (Jualan Robux)</h3>
+              <p>
+                Simulasi toko online (e-commerce) untuk produk digital, dibuat
+                menggunakan teknologi web dasar.
+              </p>
+              <a href="#gallery" class="project-link">Lihat Demo</a>
+            </div>
+          </div>
+        </div>
+      </section>
+
+      <section id="about" class="section-padding about-section">
+        <div class="container">
+          <h2>Tentang Saya</h2>
+          <p>
+            Perkenalkan, nama saya Agil Alfarezi. Saya adalah seorang mahasiswa
+            semester 5 di program studi Teknologi Informasi, Universitas Mahkota
+            Tricom Unggul. Sejak awal kuliah, saya tertarik dengan dunia
+            pemrograman dan pengembangan perangkat lunak.
+          </p>
+          <p>
+            Saya sedang mempelajari *Full-Stack Development*, dengan fokus utama
+            pada **Front-End** menggunakan HTML, CSS, dan JavaScript, Saya percaya bahwa
+            penempatan profil panjang di bagian About adalah hal yang wajar
+            karena ini memberikan ruang untuk menjelaskan secara detail latar
+            belakang, keahlian apa saja yang sedang saya pelajarin.
+          </p>
+        </div>
+      </section>
+
+      <section id="gallery" class="section-padding gallery-section">
+        <div class="container">
+          <h2>Dokumentasi & Galeri</h2>
+          <p>WEBSITE SEDERHANA & KALKULATOR</p>
+          <div class="gallery-grid">
+            <div class="gallery-item">
+              <img
+                src="arez.jpg"
+                alt="Dokumentasi 1"/>
+                <br>
+                <video controls>
+        <source src="videoku.mp4" type="video/mp4">
+        Browser kamu tidak mendukung video.
+      </video> 
+            </div>
+      </section>
+      <section id="contact" class="section-padding contact-section">
+        <div class="container contact-container">
+          <div class="contact-form-area">
+            <h3>Kontak Saya</h3>
+            <p>
+              Kamu bisa menghubungi saya melalui form di bawah ini atau lewat
+              media sosial yang tertera.
+            </p>
+            <form action="#" method="POST" class="contact-form">
+              <label for="nama">Nama:</label>
+              <input
+                type="text"
+                id="nama"
+                name="nama"
+                placeholder="Masukkan nama kamu"
+                required
+              />
+
+              <label for="email">Email:</label>
+              <input
+                type="email"
+                id="email"
+                name="email"
+                placeholder="Masukkan email kamu"
+                required
+              />
+
+              <label for="pesan">Pesan:</label>
+              <textarea
+                id="pesan"
+                name="pesan"
+                rows="6"
+                placeholder="Tulis pesan kamu..."
+                required
+              ></textarea>
+
+              <button type="submit" class="btn send-btn">Kirim</button>
+            </form>
+          </div>
+
+          <div class="location-area">
+            <h3>Lokasi Saya</h3>
+            <div class="map-container">
+              <iframe
+                src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3982.012558778619!2d98.6534237147743!3d3.5855734974015693!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x30312e0227181fcd%3A0xc3f177e7745778a4!2sMedan%2C%20Sumatera%20Utara!5e0!3m2!1sid!2sid!4v1620000000000!5m2!1sid!2sid"
+                width="100%"
+                height="350"
+                style="border: 0"
+                allowfullscreen=""
+                loading="lazy"
+                referrerpolicy="no-referrer-when-downgrade"
+              >
+              </iframe>
+              <p class="map-caption">Medan, Sumatera Utara</p>
+            </div>
+          </div>
+        </div>
+      </section>
+    </main>
+
+    <footer>
+      <div class="container">
+        <p>
+          &copy; 2025 Agil Alfarezi. Dibuat dengan semangat belajar well.
+        </p>
+      </div>
+    </footer>
+  </body>
+</html>
